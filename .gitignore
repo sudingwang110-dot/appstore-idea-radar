@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+logs/
+output/
+config.local.json
+.env*
+*.pem
+*.key
+*.sqlite*
+*.db
+*.log
+*.zip
+*.egg-info/
+.pytest_cache/
+.coverage

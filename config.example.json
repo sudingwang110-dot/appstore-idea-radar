@@ -1,0 +1,187 @@
+{
+  "rule_version": "community-1",
+  "countries": [
+    {
+      "code": "cn",
+      "name": "中国"
+    },
+    {
+      "code": "us",
+      "name": "美国"
+    },
+    {
+      "code": "jp",
+      "name": "日本"
+    },
+    {
+      "code": "sg",
+      "name": "新加坡"
+    },
+    {
+      "code": "gb",
+      "name": "英国"
+    },
+    {
+      "code": "de",
+      "name": "德国"
+    },
+    {
+      "code": "fr",
+      "name": "法国"
+    },
+    {
+      "code": "ca",
+      "name": "加拿大"
+    },
+    {
+      "code": "au",
+      "name": "澳大利亚"
+    },
+    {
+      "code": "kr",
+      "name": "韩国"
+    }
+  ],
+  "charts": [
+    {
+      "slug": "top-free",
+      "name": "总榜 · 免费榜",
+      "scope": "overall",
+      "price_type": "free"
+    },
+    {
+      "slug": "top-paid",
+      "name": "总榜 · 付费榜",
+      "scope": "overall",
+      "price_type": "paid"
+    },
+    {
+      "slug": "category-6002-top-free",
+      "name": "工具 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6002",
+      "category_name": "工具"
+    },
+    {
+      "slug": "category-6002-top-paid",
+      "name": "工具 · 付费榜",
+      "scope": "category",
+      "price_type": "paid",
+      "category_id": "6002",
+      "category_name": "工具"
+    },
+    {
+      "slug": "category-6007-top-free",
+      "name": "效率 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6007",
+      "category_name": "效率"
+    },
+    {
+      "slug": "category-6007-top-paid",
+      "name": "效率 · 付费榜",
+      "scope": "category",
+      "price_type": "paid",
+      "category_id": "6007",
+      "category_name": "效率"
+    },
+    {
+      "slug": "category-6000-top-free",
+      "name": "商业 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6000",
+      "category_name": "商业"
+    },
+    {
+      "slug": "category-6003-top-free",
+      "name": "旅游 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6003",
+      "category_name": "旅游"
+    },
+    {
+      "slug": "category-6006-top-free",
+      "name": "参考资料 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6006",
+      "category_name": "参考资料"
+    },
+    {
+      "slug": "category-6012-top-free",
+      "name": "生活 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6012",
+      "category_name": "生活"
+    },
+    {
+      "slug": "category-6013-top-free",
+      "name": "健康健美 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6013",
+      "category_name": "健康健美"
+    },
+    {
+      "slug": "category-6015-top-free",
+      "name": "财务 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6015",
+      "category_name": "财务"
+    },
+    {
+      "slug": "category-6017-top-free",
+      "name": "教育 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6017",
+      "category_name": "教育"
+    },
+    {
+      "slug": "category-6023-top-free",
+      "name": "美食佳饮 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6023",
+      "category_name": "美食佳饮"
+    },
+    {
+      "slug": "category-6024-top-free",
+      "name": "购物 · 免费榜",
+      "scope": "category",
+      "price_type": "free",
+      "category_id": "6024",
+      "category_name": "购物"
+    }
+  ],
+  "rules": {
+    "maximum_user_rating_count": 2500,
+    "new_entry_p0_max_rank": 25,
+    "rank_jump_p0_minimum": 12,
+    "rank_jump_p0_max_rank": 25,
+    "minimum_overtakes": 6,
+    "minimum_active_ratio": 0.6,
+    "persistent_total_log": 0.6,
+    "reference_tolerance_6h_hours": 1,
+    "reference_tolerance_12h_hours": 1.5,
+    "reference_tolerance_24h_hours": 2,
+    "fresh_app_days": 60,
+    "revival_app_days": 300,
+    "recent_update_days": 21,
+    "rating_min_absolute": 20,
+    "rating_min_ratio": 0.02,
+    "rating_large_absolute": 150,
+    "reversal_min_rise_log": 0.45,
+    "reversal_retention_threshold": 0.35,
+    "data_break_turnover_ratio": 0.45,
+    "data_break_minimum_shared_apps": 28,
+    "data_break_median_rank_shift": 10,
+    "minimum_feed_completeness": 0.85
+  }
+}
