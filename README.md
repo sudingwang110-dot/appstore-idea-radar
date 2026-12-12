@@ -1,14 +1,20 @@
 # AI 产品灵感雷达
 
-从 App Store 榜单变化里，找出值得做成微信小程序或网站的产品和功能。
+**想用 AI 做个小程序或网站，做什么才有人用？**
 
-**[在线体验 · 查看最新报告](https://app-opportunity-radar-cn.cievieprinzarvoy.chatgpt.site/)　｜　[真实案例 · 户型罗盘尺](docs/case.md)　｜　[下载源码 ZIP](https://github.com/sudingwang110-dot/appstore-idea-radar/archive/refs/heads/main.zip)**
+翻了一晚上 App Store，收藏了十几款看起来不错的产品。第二天打开编辑器，手里还是一串 App 名字。哪款值得花时间研究？一个人做不完整个 App，能不能只挑一个功能，先做出来给人试试？
 
-我是旺小哥。我做了一个叫「户型罗盘尺」的微信小程序，已经有用户付费订阅。这个想法，来自雷达里一条标着 **P1** 的记录。
+我做这套雷达，就是想省下每天翻榜、查资料的时间，把精力留给选方向和找用户试用。
 
-2026 年 9 月 7 日中午，《風水羅盤》排到了新加坡工具付费榜第 6 名。报告里有个判断给了我启发。手机自动测方向得用到传感器，可如果一个人手上已经有测好的度数呢？让他填进去，看盘面、查方位、存下结果，这几步就可以单独做成一个工具。
+雷达每隔 6 小时对比 10 个市场的 150 条 App Store 榜单，先找出排名明显上升的应用。AI 再查资料，把每条入选线索写成一份中文报告，讲清楚**谁在什么场景下遇到了麻烦，现有 App 怎么解决，哪一步可以单独做成小工具**。你还可以查看原始排名和资料来源，自己判断值不值得试。
 
-[看当时的原始判断](https://app-opportunity-radar-cn.cievieprinzarvoy.chatgpt.site/runs/93/apps/434614096)。当时外部资料有限，报告依据榜单和官方介绍给出建议。后来有没有人愿意付费，是把产品做出来以后才知道的。
+**[在线查看最新线索](https://app-opportunity-radar-cn.cievieprinzarvoy.chatgpt.site/)　｜　[下载离线演示](https://github.com/sudingwang110-dot/appstore-idea-radar/releases/latest/download/radar-demo.zip)　｜　[下载源码 ZIP](https://github.com/sudingwang110-dot/appstore-idea-radar/archive/refs/heads/main.zip)**
+
+## 从一款 App 里挑出第一版要做的功能
+
+拿下面模拟报告里的旅行 App 来说。几个人结伴出游，在群里商量了半天，最后三个人都带了充电头，却没人带转换插头。
+
+第一版就可以只做一张**群里能认领的装箱单**。发个链接，大家勾选各自负责的物品，出发前一眼就能看出还缺什么。下次朋友组团出游，就拿这张清单给他们试试。
 
 ![离线演示截图，虚构的装箱单、家具入户与报修案例](docs/demo.png)
 
@@ -24,6 +30,8 @@
 | 让团队看到自己的报告 | 按[部署说明](docs/guide.md)只托管生成的静态网页，保留自己的数据和参数。 |
 
 在线站计划每天北京时间 0、6、12、18 点采集。采集、分析和发布成功后，刷新网页即可看到新报告。电脑休眠、网络异常或分析中断可能造成缺期，请以网站显示的采集时间为准。下载的演示包是固定样例，本地运行的副本独立积累数据。
+
+**我自己的例子**　我是旺小哥。我从[一条榜单线索](https://app-opportunity-radar-cn.cievieprinzarvoy.chatgpt.site/runs/93/apps/434614096)里找到灵感，做了微信小程序[「户型罗盘尺」](docs/case.md)，后来有了付费订阅用户。
 
 ## 先跑一次，看看报告怎么读
 
@@ -69,7 +77,7 @@ python3 -m app_radar run --market sg --chart top-free --ai --max-ai 3
 
 ## 代码和许可
 
-开源版包含采集、比较、本地存储、AI 判断、静态网页和测试。示例配置使用独立规则版本 `community-1`，筛选参数和提示词可自行修改。线上站有自己的参数和历史，两边结果会有差异。「户型罗盘尺」是实践案例，小程序源码和订阅资料独立保留。
+开源版包含采集、比较、本地存储、AI 判断、静态网页和测试。示例配置使用独立规则版本 `community-1`，筛选参数和提示词可自行修改。线上站有自己的参数和历史，两边结果会有差异。案例中的小程序源码和订阅资料独立保留。
 
 [参与贡献](CONTRIBUTING.md) · [首版说明](CHANGELOG.md) · [MIT 许可证](LICENSE)
 
